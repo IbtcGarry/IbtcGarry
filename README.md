@@ -2,7 +2,7 @@
 
 # GARRY'S CAFÉ
 
-**NOW SERVING: CODE, GAMES & GOOD IDEAS**
+**CS Student @ UIC · Full-Stack Web Developer (React, TypeScript, Angular) · Builder of Student Productivity Tools**
 
 </div>
 
@@ -23,28 +23,55 @@
 └──────────────────────────────────────────────┘
 ```
 
-> CS student at UIC dedicated to development and learning.
-> I build things, solve problems, and stay curious, one cup at a time.
+Hi, I'm Garry, a Computer Science student at the University of Illinois Chicago who
+likes turning everyday problems into working software. My biggest project so far,
+CanBlack, pulls assignments from Canvas, Blackboard and Gradescope into one dashboard
+and calendar, because I was tired of checking three sites to see what was due. I also
+build full-stack web apps with React, Next.js and Angular, and design portfolio sites for
+artists and photographers. In class I focus on data structures and algorithms,
+object-oriented programming and C/C++. I'm looking for a software engineering
+internship where I can ship real features and keep learning.
 
-## TODAY'S MENU
+## TECHNICAL SKILLS
 
 ```
 ┌──────────────────────────────────────────────┐
 │                    HOT DRINKS                │
+│                   (LANGUAGES)                │
 ├──────────────────────────────────────────────┤
-│  ESPRESSO ............ quick scripts    2.20 │
-│  AMERICANO ........... full-stack apps  2.50 │
-│  CAPPUCCINO .......... game dev         2.80 │
-│  FLAT WHITE .......... web scrapers     2.70 │
-│  HOT CHOCOLATE ....... side projects    3.00 │
+│  TYPESCRIPT ..........................  2.20 │
+│  JAVASCRIPT ..........................  2.50 │
+│  C / C++ .............................  2.80 │
+│  DART ................................  2.70 │
+│  SQL (POSTGRESQL) ....................  3.00 │
 ├──────────────────────────────────────────────┤
 │                    COLD DRINKS               │
+│             (FRAMEWORKS AND TOOLS)           │
 ├──────────────────────────────────────────────┤
-│  REACTJS COLD BREW ...................  3.50 │
-│  DSA MATCHA LATTE ....................  3.80 │
-│  OOP GREEN TEA .......................  3.00 │
+│  REACT · NEXT.JS · VITE ..............  3.50 │
+│  ANGULAR · FLUTTER ...................  3.70 │
+│  TAILWIND CSS · HTML · CSS ...........  3.30 │
+│  SUPABASE · APPWRITE .................  3.80 │
+│  GIT · GITHUB · VERCEL ...............  3.00 │
+├──────────────────────────────────────────────┤
+│                   PASTRIES                   │
+│                  (CONCEPTS)                  │
+├──────────────────────────────────────────────┤
+│  DATA STRUCTURES & ALGORITHMS ........  3.80 │
+│  OBJECT-ORIENTED PROGRAMMING .........  3.00 │
+│  REST APIS · AUTHENTICATION ..........  3.50 │
 └──────────────────────────────────────────────┘
 ```
+
+## TODAY'S SPECIALS (PROJECTS)
+
+| Project | What it is | Links |
+|---|---|---|
+| **CanBlack: UIC Assignment Dashboard** | One dashboard and calendar for assignments across Canvas, Blackboard and Gradescope, so students see everything due in one place. | [Live](https://canblackhomescraper.vercel.app) |
+| **CanBlack Mobile** | The Flutter mobile version of CanBlack, bringing the assignment calendar to Android and iOS. | [Repo](https://github.com/IbtcGarry/CanBlackHomeScraperMobile) · [Live](https://scrapeuic.vercel.app) |
+| **JobRepo: Job Board App** | An Angular job board backed by Appwrite with username/password sign-up, protected pages, and automatic deploys to Vercel. | [Repo](https://github.com/IbtcGarry/JobRepo) · [Live](https://jobtest-beta.vercel.app) |
+| **SForS: Photography Portfolio** | A React + Tailwind photography portfolio mixing a clean gallery layout with a bold skate-magazine style, with a filterable gallery. | [Repo](https://github.com/IbtcGarry/SForS) · [Live](https://photoper-seven.vercel.app) |
+| **Tat: Tattoo Artist Portfolio** | A themed portfolio site for a UIC student's tattoo work, built with TypeScript and a Postgres backend. | [Repo](https://github.com/IbtcGarry/Tat) · [Live](https://tat-indol.vercel.app) |
 
 <div align="center">
 
