@@ -64,8 +64,6 @@ usually skating or working out!
 └──────────────────────────────────────────────┘
 ```
 
-## TODAY'S SPECIALS (PROJECTS)
-
 | Project | What it is | Links |
 |---|---|---|
 | **CanBlack: UIC Assignment Dashboard** | One dashboard and calendar for assignments across Canvas, Blackboard and Gradescope, so students see everything due in one place. | [Repo](https://github.com/IbtcGarry/CanBlackHomeScraper) · [Live](https://canblackhomescraper.vercel.app) |
