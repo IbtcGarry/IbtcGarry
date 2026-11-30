@@ -1,14 +1,12 @@
 <div align="center">
 
-# ☕ G A R R Y ' S &nbsp; C A F É
+# G A R R Y ' S &nbsp; C A F É
 
 **NOW SERVING: CODE, GAMES & GOOD IDEAS**
 
-<img src="./menu.svg" alt="Black and white café-style menu of skills and projects" width="100%"/>
-
 </div>
 
-## 🖤 ABOUT THE BARISTA
+## ABOUT THE BARISTA
 
 ```
 ┌──────────────────────────────────────────────┐
@@ -28,7 +26,7 @@
 > CS student at UIC dedicated to development and learning.
 > I build things, solve problems, and stay curious, one cup at a time.
 
-## 🤍 TODAY'S MENU
+## TODAY'S MENU
 
 ```
 ┌──────────────────────────────────────────────┐
@@ -42,21 +40,21 @@
 ├──────────────────────────────────────────────┤
 │                    COLD DRINKS               │
 ├──────────────────────────────────────────────┤
-│  C++ ESPRESSO TONIC ...................... ✔ │
-│  REACTJS COLD BREW ....................... ✔ │
-│  DSA MATCHA LATTE ........................ ✔ │
-│  OOP GREEN TEA ........................... ✔ │
+│  C++ ESPRESSO TONIC ..................  3.70 │
+│  REACTJS COLD BREW ...................  3.50 │
+│  DSA MATCHA LATTE ....................  3.80 │
+│  OOP GREEN TEA .......................  3.00 │
 └──────────────────────────────────────────────┘
 ```
 
 <div align="center">
 
-### ☕ VISIT THE SHOP
+### VISIT THE SHOP
 
-[![Website](https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://garrysport.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/garry-rodgers-a84816326/)
-[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IbtcGarry)
-[![Email](https://img.shields.io/badge/CONTACT_ME-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:garryrodgers20050@gmail.com)
+**[WEBSITE](https://garrysport.vercel.app/)** &nbsp;·&nbsp;
+**[LINKEDIN](https://www.linkedin.com/in/garry-rodgers-a84816326/)** &nbsp;·&nbsp;
+**[GITHUB](https://github.com/IbtcGarry)** &nbsp;·&nbsp;
+**[CONTACT ME](mailto:garryrodgers20050@gmail.com)**
 
 *open 24/7 · no reservations needed · pull requests welcome*
 
