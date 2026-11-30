@@ -68,7 +68,7 @@ usually skating or working out!
 
 | Project | What it is | Links |
 |---|---|---|
-| **CanBlack: UIC Assignment Dashboard** | One dashboard and calendar for assignments across Canvas, Blackboard and Gradescope, so students see everything due in one place. | [Live](https://canblackhomescraper.vercel.app) |
+| **CanBlack: UIC Assignment Dashboard** | One dashboard and calendar for assignments across Canvas, Blackboard and Gradescope, so students see everything due in one place. | [Repo](https://github.com/IbtcGarry/CanBlackHomeScraper) · [Live](https://canblackhomescraper.vercel.app) |
 | **CanBlack Mobile** | The Flutter mobile version of CanBlack, bringing the assignment calendar to Android and iOS. | [Repo](https://github.com/IbtcGarry/CanBlackHomeScraperMobile) · [Live](https://scrapeuic.vercel.app) |
 | **JobRepo: Job Board App** | An Angular job board backed by Appwrite with username/password sign-up, protected pages, and automatic deploys to Vercel. | [Repo](https://github.com/IbtcGarry/JobRepo) · [Live](https://jobtest-beta.vercel.app) |
 | **SForS: Photography Portfolio** | A React + Tailwind photography portfolio mixing a clean gallery layout with a bold skate-magazine style, with a filterable gallery. | [Repo](https://github.com/IbtcGarry/SForS) · [Live](https://photoper-seven.vercel.app) |
