@@ -1,6 +1,6 @@
 <div align="center">
 
-# G A R R Y ' S &nbsp; C A F É
+# GARRY'S CAFÉ
 
 **NOW SERVING: CODE, GAMES & GOOD IDEAS**
 
