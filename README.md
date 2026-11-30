@@ -23,14 +23,15 @@
 └──────────────────────────────────────────────┘
 ```
 
-Hi, I'm Garry, a Computer Science student at the University of Illinois Chicago who
-likes turning everyday problems into working software. My biggest project so far,
-CanBlack, pulls assignments from Canvas, Blackboard and Gradescope into one dashboard
-and calendar, because I was tired of checking three sites to see what was due. I also
-build full-stack web apps with React, Next.js and Angular, and design portfolio sites for
-artists and photographers. In class I focus on data structures and algorithms,
-object-oriented programming and C/C++. I'm looking for a software engineering
-internship where I can ship real features and keep learning.
+I'm Garry Rodgers, a Computer Science student at the University of Illinois Chicago.
+I started my computer science journey like many others: just a curious kid on the web.
+Playing games and browsing websites wasn't enough for a younger me, and I realized I
+wanted more. I picked up an early leadership role at a young age while playing Roblox
+games, and realized that I wanted to create and own games instead of just playing them.
+Being a leader came naturally to me, so I started my own company, MarketMinks, where I
+build websites for others, sometimes for money and sometimes just for the experience!
+I'm pretty much glued to my computer, but when I'm not on a desktop or laptop I'm
+usually skating or working out!
 
 ## TECHNICAL SKILLS
 
